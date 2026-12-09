@@ -1,6 +1,4 @@
-2. Money Ledger - Finance, Business & Investing
-
-3. The God Graveyard - Ancient History, Mythology & Dark Legends# Hi, I'm Prompt Circuit 👋
+Hi, I'm Prompt Circuit 👋
 
 I run 3 Faceless YouTube Channels:
 
@@ -21,5 +19,8 @@ All my video prompts are in this repository. Use them for free!
 For Collab - Comment on my latest video# All-prompts-and-scripts-for-my-3-YouTube-channels---Prompt-Circuit-Money-Ledger-The-God-Graveyard
 
 2. Money Ledger - Finance, Business & Investing
+
+3. The God Graveyard - Ancient History, Mythology & Dark Legends
+4. 2. Money Ledger - Finance, Business & Investing
 
 3. The God Graveyard - Ancient History, Mythology & Dark Legends
