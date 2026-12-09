@@ -1,4 +1,6 @@
-# Hi, I'm Prompt Circuit 👋
+2. Money Ledger - Finance, Business & Investing
+
+3. The God Graveyard - Ancient History, Mythology & Dark Legends# Hi, I'm Prompt Circuit 👋
 
 I run 3 Faceless YouTube Channels:
 
