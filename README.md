@@ -3,7 +3,7 @@ Hi, I'm Prompt Circuit 👋
 I run 3 Faceless YouTube Channels:
 
 ### 1. Prompt Circuit - AI, Technology & Automation
-👉 [Watch Here](https://youtube.com/@promptcircuit)
+👉 https://youtube.com/@promptcircuit5?si=NCfGY2a5H2AtbGdK
 
 ### 2. Money Ledger - Finance, Business & Investing
 👉https://youtube.com/@moneyledger5?si=QAyzc7RBH_UV7Sc5
